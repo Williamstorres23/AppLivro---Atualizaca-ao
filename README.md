@@ -1,50 +1,15 @@
-# Welcome to your Expo app 👋
+📚 Leia.Me — Seu novo melhor amigo para explorar livros!
+Se você ama livros (ou quer começar a amar), o Leia.Me é o aplicativo perfeito para você! Aqui você encontra um universo de histórias, autores incríveis e aquele resumo que te deixa com vontade de devorar o livro.
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
-## Get started
-
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+✨O que o Leia.Me faz por você?
+Descubra livros incríveis com detalhes que vão além da capa;
+Saiba quem escreveu, quando foi lançado e quantas páginas você prende;
+Explore gêneros variados para qualquer clima — romance, aventura, suspense e muito mais;
+Leia resumos que te dão o gosto da história sem spoiler;
+Tudo isso numa interface limpa e fácil de usar, porque seu tempo é precioso.
+Desenvolvido por Maria Fernanda e Williams Torres 🛠️👩🏼‍💻👨🏼‍💻
+🛠️ Como dar os primeiros passos?
+Clone esse cantinho literário no seu computador:
+git clone https://github.com/seuusuario/leia.me.git
+Link dos vídeos demonstrativos
+https://drive.google.com/drive/folders/1hseYFns4LL1LxciLKseN954i3atrigkT?usp=sharing
